@@ -16,6 +16,10 @@ Every sprite, UI element and sound in this repository is **generated procedurall
 
 <p align="center"><em>Main menu &nbsp;·&nbsp; 3-2-1-GO countdown &nbsp;·&nbsp; Gameplay &nbsp;·&nbsp; Pause menu &nbsp;·&nbsp; Game over (new best!)</em></p>
 
+<p align="center">
+  <img src="docs/screenshots/GamePlayVideo.gif" width="480" alt="Gameplay video">
+</p>
+
 ---
 
 ## Table of contents
