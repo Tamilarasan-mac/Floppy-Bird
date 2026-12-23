@@ -1,6 +1,6 @@
-# Auto detect text files
+# Git text normalization
 * text=auto
 
-# Exclude ShaderLab from GitHub language statistics
-*.shader linguist-detectable=false
-*.shaderlab linguist-detectable=false
+# Exclude Unity shader files from language statistics
+*.shader linguist-vendored=true
+*.shaderlab linguist-vendored=true
