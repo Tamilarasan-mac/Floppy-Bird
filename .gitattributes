@@ -1,5 +1,5 @@
-# Auto detect text files and perform LF normalization
+# Normalize text files
 * text=auto
-# Exclude Unity ShaderLab files from GitHub language statistics
-*.shader linguist-detectable=false
-*.shaderlab linguist-detectable=false
+# Exclude ShaderLab files from language statistics
+*.shader -linguist-detectable
+*.shaderlab -linguist-detectable
