@@ -1,5 +1,6 @@
 # Normalize text files
 * text=auto
-# Exclude ShaderLab files from language statistics
-*.shader -linguist-detectable
-*.shaderlab -linguist-detectable
+
+# Exclude ShaderLab from language statistics
+*.shader linguist-detectable=false
+*.shaderlab linguist-detectable=false
