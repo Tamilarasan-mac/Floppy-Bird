@@ -1,6 +1,6 @@
-# Auto detect text files
+# Normalize text files
 * text=auto
 
-# Exclude Unity ShaderLab files from language statistics
-*.shader linguist-vendored
-*.shaderlab linguist-vendored
+# Exclude ShaderLab from language statistics
+*.shader linguist-detectable=false
+*.shaderlab linguist-detectable=false
